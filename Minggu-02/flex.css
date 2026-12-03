@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box;
+}
+
+.wadah {
+    display: flex;
+    background-color: #ddd;
+    padding: 10px;
+    justify-content: space-around;
+    align-items: center;
+    height: 200px;
+    gap: 15px;
+    flex-direction: row;
+
+}
+
+.item {
+    background-color: #2980b9;
+    color: white;
+    padding: 20px;
+    margin: 5px;
+}
