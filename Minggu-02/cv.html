@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CV Erick Perdana</title>
 
     <link rel="stylesheet" href="style.css">
@@ -22,7 +23,7 @@
     </header>
 
     <main>
-        <section>
+        <section id="tentang">
             <h2>Tentang Saya</h2>
             <p>Saya sedang belajar web development dari dasar</p>
 
@@ -36,13 +37,14 @@
             <p><a href="https://github.com/erickperdana982-sketch">GitHub Saya</a></p>
         </section>
 
-        <section>
+        <section id="keahlian">
             <h2>Keahlian</h2>
-            <ul>
-                <li>HTML</li>
-                <li>JavaScript dasar</li>
-                <li>Git & GitHub</li>
-            </ul>
+            <div class="keahlian-grid">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Git & GitHub</div>
+            </div>
         </section>
 
         <section>
@@ -60,7 +62,7 @@
                 </tr>
             </table>
         </section>
-        <section>
+        <section id="kontak">
             <h2>Hubungi Saya</h2>
             <form>
                 <label for="Nama">Nama</label><br>
