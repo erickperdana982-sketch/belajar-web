@@ -3,7 +3,11 @@ const tombolTambah = document.querySelector("#tombol-tambah");
 const daftar = document.querySelector("#daftar-tugas");
 const info = document.querySelector("#info");
 
-const tugas = [];
+let tugas = JSON.parse(localStorage.getItem("tugas")) || [];
+
+function simpan() {
+    localStorage.setItem("tugas", JSON.stringify(tugas));
+}
 
 function tampilkan() {
     daftar.innerHTML = "";
@@ -19,6 +23,7 @@ function tampilkan() {
 
         span.addEventListener("click", function () {
             tugas[i].selesai = !tugas[i].selesai;
+            simpan();
             tampilkan();
         });
 
@@ -28,6 +33,7 @@ function tampilkan() {
         tombolHapus.textContent = "Hapus";
         tombolHapus.addEventListener("click", function () {
             tugas.splice(i, 1);
+            simpan();
             tampilkan();
         });
         li.appendChild(tombolHapus);
@@ -49,6 +55,7 @@ tombolTambah.addEventListener("click", function () {
 
     tugas.push({ teks: teks, selesai: false });
     input.value = "";
+    simpan();
     tampilkan();
 });
 
