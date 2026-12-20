@@ -1,0 +1,51 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #dfeaf5;
+    margin: 0;
+    padding: 20px;
+}
+
+.kotak {
+    max-width: 420px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#form-cari {
+    display: flex;
+    gap: 10px;
+}
+
+#input-kota {
+    flex: 1;
+    padding: 10px;
+}
+
+#form-cari button {
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.kartu {
+    text-align: center;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #f4f8fc;
+    border-radius: 8px;
+}
+
+.suhu {
+    font-size: 48px;
+    margin: 10px 0;
+    color: #2980b9;
+}

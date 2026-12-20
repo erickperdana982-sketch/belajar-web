@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Cuaca</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="kotak">
+        <h1>Aplikasi Cuaca</h1>
+
+        <form id="form-cari">
+            <input type="text" id="input-kota" placeholder="Ketik nama kota, contoh: Medan">
+            <button type="submit">Cari</button>
+        </form>
+
+        <p id="status"></p>
+
+        <div id="hasil" class="kartu" hidden>
+            <h2 id="nama-kota"></h2>
+            <p class="suhu"><span id="suhu"></span>°C</p>
+            <p id="kondisi"></p>
+            <p>Angin: <span id="angin"></span> km/jam</p>
+        </div>
+    </main>
+
+    <script src="script.js"></Script>
+</body>
+</html>
